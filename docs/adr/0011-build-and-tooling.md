@@ -47,3 +47,9 @@ three.js is one chunk of about 740 KB by design, so Vite's chunk-size warning is
 Where: `index.html` — the `analytics.hugoogb.dev` script
 
 Visits are counted by a self-hosted, cookieless Umami. `data-domains` limits it to `hugoogb.dev`, so localhost, end-to-end runs and Vercel previews load the script but send nothing.
+
+### Link clicks are sent in the background
+
+Where: `src/utils/trackLink.ts`; `src/client/linkClicks.ts`
+
+Contact links send `contact-click` with the method, and every other outbound link sends `project-click` with its address. One document listener covers Story, Text and the town's cards; `openLink` and `copyEmail` cover the keyboard shortcuts. Umami's own `data-umami-event` attributes are not used: on a same-tab link such as the email one, they hold the click until the analytics server answers, and they miss the shortcuts.

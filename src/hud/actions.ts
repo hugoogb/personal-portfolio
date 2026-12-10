@@ -5,19 +5,22 @@ import type { Command } from "@/hud/commands";
 import { enterStory, enterText } from "@/story/transitions";
 import { useBaseCamp } from "@/store/store";
 import { isTouchOnly } from "@/utils/input";
+import { EMAIL_HREF, trackLink } from "@/utils/trackLink";
 import { NARROW_WIDTH, VIEW_MAX } from "@/world/lib/camera";
 import { OVERVIEW } from "@/world/lib/map";
 
 export const openLink = (href: string) => {
+  trackLink(href);
   window.open(href, "_blank", "noopener");
 };
 
 export const copyEmail = async () => {
+  trackLink(EMAIL_HREF);
   try {
     await navigator.clipboard.writeText(CONTACT.EMAIL);
     useBaseCamp.getState().toast(`Copied ${CONTACT.EMAIL}`);
   } catch {
-    window.location.href = `mailto:${CONTACT.EMAIL}`;
+    window.location.href = EMAIL_HREF;
   }
 };
 
