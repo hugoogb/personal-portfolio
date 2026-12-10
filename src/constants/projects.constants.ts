@@ -43,7 +43,7 @@ export const PROJECTS: Project[] = [
   },
   {
     name: "ReadLedger",
-    desc: "A manga collection tracker that goes past a checklist - reading progress, yearly goals, what you've spent and what you've saved buying second-hand, with series data from MangaDex.",
+    desc: "A tracker for every book you own, from novels to manga - reading progress, yearly goals, what you've spent and what you've saved buying second-hand.",
     techStack: {
       languages: [TechId.Typescript],
       frontend: [TechId.React, TechId.Nextjs, TechId.Tailwind],
@@ -54,7 +54,7 @@ export const PROJECTS: Project[] = [
     src: readledgerImg,
     alt: "ReadLedger landing page with a dashboard preview of volumes owned, series, reading progress and money spent",
     srcSetWebp: srcSet(readledger640, readledger1280),
-    stats: ["MangaDex import", "Passwordless email-code auth", "Spend & savings analytics"],
+    stats: ["ISBN barcode scanning", "Passwordless email-code auth", "Spend & savings analytics"],
     repoUrl: "https://github.com/hugoogb/readledger",
   },
   {
