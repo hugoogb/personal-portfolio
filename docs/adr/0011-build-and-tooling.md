@@ -41,3 +41,9 @@ The build writes which chunks import which for the budget check, outside dist so
 Where: `vite.config.ts` `build.chunkSizeWarningLimit`
 
 three.js is one chunk of about 740 KB by design, so Vite's chunk-size warning is raised to 800 KB. The size gate that matters is `scripts/check-budgets.mjs`.
+
+### Analytics counts the live domain only
+
+Where: `index.html` — the `analytics.hugoogb.dev` script
+
+Visits are counted by a self-hosted, cookieless Umami. `data-domains` limits it to `hugoogb.dev`, so localhost, end-to-end runs and Vercel previews load the script but send nothing.
