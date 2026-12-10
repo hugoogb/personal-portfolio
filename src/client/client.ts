@@ -1,6 +1,7 @@
 import { inject as injectAnalytics } from "@vercel/analytics";
 import { injectSpeedInsights } from "@vercel/speed-insights";
 import { startAccentFavicon } from "@/client/accentFavicon";
+import { startLinkClicks } from "@/client/linkClicks";
 import { startStatus } from "@/client/status";
 import { startTown } from "@/client/town";
 import { baseCamp } from "@/store/core";
@@ -44,6 +45,7 @@ const wireRailChip = () => {
 export const startClient = (root: HTMLElement) => {
   injectAnalytics();
   injectSpeedInsights();
+  startLinkClicks();
   startAccentFavicon();
   startStatus();
   startStoryStatus();
