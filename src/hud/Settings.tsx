@@ -3,6 +3,7 @@ import { HexColorInput, HexColorPicker } from "react-colorful";
 import { TIER_NAMES, type QualityMode } from "@/boot/tiers";
 import { PRESET_COLORS } from "@/constants/colors.constants";
 import { useBarcelonaHour } from "@/hooks/useBarcelonaHour";
+import { CloseIcon } from "@/hud/icons";
 import { useDialog } from "@/hud/useDialog";
 import { useBaseCamp, type HudMode } from "@/store/store";
 import { clockText, nightAmount } from "@/world/lib/sun";
@@ -51,7 +52,7 @@ export function Settings() {
           aria-label="Close settings"
           onClick={() => setPanel(null)}
         >
-          ×
+          <CloseIcon />
         </button>
       </div>
       <fieldset className="panel__group">

@@ -61,9 +61,7 @@ const preloadFonts = (): Plugin => ({
     handler(_html, ctx) {
       if (!ctx.bundle) return;
       return Object.keys(ctx.bundle)
-        .filter((file) =>
-          /(hanken-grotesk-latin-wght|raleway-latin-wght)-normal-.*\.woff2$/.test(file),
-        )
+        .filter((file) => /hanken-grotesk-latin-wght-normal-.*\.woff2$/.test(file))
         .map((file) => ({
           tag: "link",
           attrs: {
@@ -103,12 +101,7 @@ const preloadTown = (): Plugin => ({
       }
       if (!files.length) return;
       const hrefs = JSON.stringify(files.map((f) => `/${f}`));
-      const fonts = JSON.stringify(
-        Object.keys(ctx.bundle)
-          .filter((f) => /barlow-condensed-latin-600-normal-.*\.woff2$/.test(f))
-          .map((f) => `/${f}`),
-      );
-      const script = `<script>if(document.documentElement.classList.contains("mode-explore")){for(const h of ${hrefs}){const l=document.createElement("link");l.rel="modulepreload";l.crossOrigin="";l.href=h;document.head.appendChild(l)}for(const h of ${fonts}){const l=document.createElement("link");l.rel="preload";l.as="font";l.type="font/woff2";l.crossOrigin="";l.href=h;document.head.appendChild(l)}}</script>`;
+      const script = `<script>if(document.documentElement.classList.contains("mode-explore")){for(const h of ${hrefs}){const l=document.createElement("link");l.rel="modulepreload";l.crossOrigin="";l.href=h;document.head.appendChild(l)}}</script>`;
       const head = html.indexOf(headScript.slice(0, 40));
       if (head < 0) throw new Error("preloadTown: the head script is not in index.html");
       const at = html.indexOf("</script>", head);
