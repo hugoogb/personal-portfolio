@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  --font-primary: "Raleway", system-ui, sans-serif;
+  --font-primary: "Hanken Grotesk", system-ui, sans-serif;
   --font-display: "Hanken Grotesk", system-ui, sans-serif;
   /* Reserved for genuine machine strings - hostnames, package names, endpoints.
      Never for small labels, where a mono face is decoration rather than meaning. */
@@ -77,15 +77,15 @@
   }
 
   h1 {
-    @apply text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-display font-black leading-[1.1] tracking-tight;
+    @apply text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-display font-semibold leading-[1.1] tracking-tight;
   }
 
   h2 {
-    @apply text-2xl sm:text-3xl md:text-4xl font-display font-bold leading-tight tracking-tight;
+    @apply text-2xl sm:text-3xl md:text-4xl font-display font-semibold leading-tight tracking-tight;
   }
 
   h3 {
-    @apply text-xl sm:text-2xl font-display font-bold leading-tight;
+    @apply text-xl sm:text-2xl font-display font-semibold leading-tight;
   }
 }
 

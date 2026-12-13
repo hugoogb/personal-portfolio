@@ -1,6 +1,7 @@
 import memoji from "@/assets/memojis/natural-128.png";
 import { ORDER } from "@/content/places";
 import { useBarcelonaHour } from "@/hooks/useBarcelonaHour";
+import { FullscreenIcon, MoonIcon, SettingsIcon, SunIcon } from "@/hud/icons";
 import { liveCount } from "@/hud/pill";
 import { useBaseCamp, type Panel } from "@/store/store";
 import { clockText, nightAmount } from "@/world/lib/sun";
@@ -53,8 +54,8 @@ export function TopBar() {
         </li>
         <li className="hud-stat" data-wide-only title="Time in Barcelona">
           <span className="hud-label">BCN</span> {clockText(hour)}{" "}
-          <span role="img" aria-label={night ? "night" : "day"}>
-            {night ? "☾" : "☀"}
+          <span className="hud-stat__icon" role="img" aria-label={night ? "night" : "day"}>
+            {night ? <MoonIcon /> : <SunIcon />}
           </span>
         </li>
       </ul>
@@ -85,7 +86,7 @@ export function TopBar() {
         aria-expanded={panel === "settings"}
         onClick={() => toggle("settings")}
       >
-        ⚙
+        <SettingsIcon />
       </button>
       {canFullscreen() && (
         <button
@@ -95,7 +96,7 @@ export function TopBar() {
           aria-label="Fullscreen"
           onClick={toggleFullscreen}
         >
-          ⛶
+          <FullscreenIcon />
         </button>
       )}
     </header>
