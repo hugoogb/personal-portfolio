@@ -271,6 +271,7 @@ test("a down service shows Down on its card and the top bar counts only what is 
 });
 
 test.describe("on High", () => {
+  test.use({ viewport: { width: 800, height: 500 } });
   const HIGH = JSON.stringify({
     state: { qualityMode: "High", seen: true, chosenMode: "explore" },
     version: 1,

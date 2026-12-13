@@ -18,6 +18,12 @@ Where: `e2e/world.spec.ts` "Lite keeps the story on the still image"
 
 Picking Lite removes the radio itself, so `check()` cannot confirm its state afterwards.
 
+### The High tests run in an 800×500 viewport
+
+Where: `e2e/world.spec.ts` `test.describe("on High")`
+
+SwiftShader draws High's effects on the CPU, so each frame costs in proportion to the pixel count. At the default 1280×720, one canvas screenshot took about 4 s on its own, and with the suite's parallel workers sharing the CPU the effects test ran past the 30 s timeout. 800×500 keeps the wide HUD layout (it switches at 760 px) and cuts the pixels by more than half.
+
 ### A caught effects failure shows as one pageerror
 
 Where: `e2e/world.spec.ts` "a failed effects chunk leaves the town running"
