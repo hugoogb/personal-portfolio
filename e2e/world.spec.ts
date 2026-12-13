@@ -135,7 +135,7 @@ test("Lite keeps the story on the still image, and Explore turns the town back o
   await expect(explore).not.toHaveAttribute("aria-disabled");
   await expect(explore).toHaveAttribute(
     "title",
-    "3D is off (Lite) - choose Explore to turn it back on",
+    "3D is off (Lite). Choose Explore to turn it back on.",
   );
   await explore.click();
   await ready(page);
