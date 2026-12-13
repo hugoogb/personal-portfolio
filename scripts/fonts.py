@@ -1,5 +1,5 @@
 """
-Cuts the story's two variable fonts down to the weights the site uses and
+Cuts the story's variable font down to the weights the site uses and
 writes them, with their @font-face rules, to src/assets/fonts and
 src/styles/fonts.css. Both are committed; run this again after a fontsource
 update or when the CSS starts using a weight outside WEIGHTS:
@@ -27,8 +27,7 @@ CSS = ROOT / "src/styles/fonts.css"
 
 # family name in CSS -> (fontsource package, weight range in use)
 WEIGHTS = {
-    "Raleway": ("raleway", (400, 600)),
-    "Hanken Grotesk": ("hanken-grotesk", (400, 900)),
+    "Hanken Grotesk": ("hanken-grotesk", (400, 600)),
 }
 SUBSETS = ["latin-ext", "latin"]
 

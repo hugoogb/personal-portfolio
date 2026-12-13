@@ -1,4 +1,3 @@
-import "@fontsource/barlow-condensed/600.css";
 import "@/hud/hud.css";
 import { useEffect } from "react";
 import { PLACE_BY_ID, placeBySlug } from "@/content/places";
