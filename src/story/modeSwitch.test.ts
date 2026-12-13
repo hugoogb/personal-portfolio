@@ -61,7 +61,7 @@ describe("mountModeSwitch", () => {
     render();
     expect(explore().getAttribute("aria-disabled")).toBeNull();
     expect(explore().getAttribute("title")).toBe(
-      "3D is off (Lite) - choose Explore to turn it back on",
+      "3D is off (Lite). Choose Explore to turn it back on.",
     );
     fireEvent.click(explore());
     const s = useBaseCamp.getState();

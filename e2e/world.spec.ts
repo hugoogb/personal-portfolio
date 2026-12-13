@@ -135,7 +135,7 @@ test("Lite keeps the story on the still image, and Explore turns the town back o
   await expect(explore).not.toHaveAttribute("aria-disabled");
   await expect(explore).toHaveAttribute(
     "title",
-    "3D is off (Lite) - choose Explore to turn it back on",
+    "3D is off (Lite). Choose Explore to turn it back on.",
   );
   await explore.click();
   await ready(page);
@@ -271,6 +271,7 @@ test("a down service shows Down on its card and the top bar counts only what is 
 });
 
 test.describe("on High", () => {
+  test.use({ viewport: { width: 800, height: 500 } });
   const HIGH = JSON.stringify({
     state: { qualityMode: "High", seen: true, chosenMode: "explore" },
     version: 1,

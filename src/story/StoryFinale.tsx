@@ -14,7 +14,7 @@ export function StoryFinale() {
           That's the tour.
         </p>
         <button type="button" className="story-btn story-btn--primary" data-explore-cta disabled>
-          Explore the town &rarr;
+          Explore the town
         </button>
         <p id="explore-why" className="story-note story-finale__why" hidden />
       </div>

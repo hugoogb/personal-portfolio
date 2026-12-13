@@ -37,6 +37,7 @@ export function Console() {
         data-autofocus
         className="console__input"
         role="combobox"
+        aria-label="Command"
         aria-expanded="true"
         aria-controls="console-results"
         aria-activedescendant={current ? `cmd-${current.id}` : undefined}

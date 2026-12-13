@@ -26,7 +26,7 @@ export const copyEmail = async () => {
 
 export const canRunPrimary = (place: Place) => place.primary.action !== "drive" || !isTouchOnly();
 
-const NO_KEYBOARD = "Driving needs a keyboard: try it on a computer";
+const NO_KEYBOARD = "Driving needs a keyboard. Try it on a computer.";
 
 const drive = () => {
   const s = useBaseCamp.getState();

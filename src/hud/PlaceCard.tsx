@@ -31,7 +31,7 @@ export function PlaceCard({ place }: { place: Place }) {
           <p className="card__kind hud-label">{place.kind}</p>
           <h2 className="card__name">{place.name}</h2>
         </div>
-        <span className={`pill pill--${pill.tone}`}>{pill.text}</span>
+        {pill && <span className={`pill pill--${pill.tone}`}>{pill.text}</span>}
       </div>
       <div className="card__body">
         <p className="card__desc">{place.desc}</p>
