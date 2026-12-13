@@ -18,7 +18,7 @@ export function StoryContact() {
         <h2 id="contact-title">Get in touch</h2>
         <p className="story-text">
           I'm open to remote roles and freelance projects, and I work across EU and US hours. Email
-          is the fastest way to reach me - I read everything and I answer.
+          is the fastest way to reach me. I read everything and I answer.
         </p>
         <p className="story-text">
           <a className="story-email" href={`mailto:${CONTACT.EMAIL}`}>

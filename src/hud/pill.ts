@@ -2,16 +2,16 @@ import { STATUS_TARGETS } from "@/content/services";
 import type { Place, PlaceId } from "@/content/types";
 import type { StatusMap } from "@/store/store";
 
-export type PillTone = "ok" | "down" | "unknown" | "pre" | "neutral";
+export type PillTone = "ok" | "down" | "unknown" | "pre";
 
 const SERVICES = new Set<PlaceId>(STATUS_TARGETS.map((t) => t.id));
 
 export const pillFor = (
   place: Place,
   status: StatusMap | "unknown",
-): { text: string; tone: PillTone } => {
-  if (place.preLaunch) return { text: place.pill, tone: "pre" };
-  if (!SERVICES.has(place.id)) return { text: place.pill, tone: "neutral" };
+): { text: string; tone: PillTone } | null => {
+  if (place.preLaunch) return { text: "Pre-launch", tone: "pre" };
+  if (!SERVICES.has(place.id)) return null;
   const s = status === "unknown" ? undefined : status[place.id];
   if (!s) return { text: "Status unavailable", tone: "unknown" };
   if (!s.ok) return { text: "Down", tone: "down" };

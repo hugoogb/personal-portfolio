@@ -256,7 +256,6 @@
 .toast {
   margin: 0;
   padding: 8px 14px;
-  border-left: 4px solid var(--acc);
   font-weight: 700;
   font-size: 14px;
   white-space: nowrap;

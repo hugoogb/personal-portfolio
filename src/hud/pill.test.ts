@@ -22,16 +22,16 @@ describe("pillFor", () => {
   });
 
   it("keeps pre-launch amber even when the waitlist is up", () => {
-    const waitlist = { ...PLACE_BY_ID.wt, pill: "Pre-launch", preLaunch: true };
+    const waitlist = { ...PLACE_BY_ID.wt, preLaunch: true };
     expect(pillFor(waitlist, { wt: { ok: true, ms: 80 } })).toEqual({
       text: "Pre-launch",
       tone: "pre",
     });
   });
 
-  it("uses the place's own pill where there is no service", () => {
-    expect(pillFor(PLACE_BY_ID.hq, "unknown")).toEqual({ text: "You are here", tone: "neutral" });
-    expect(pillFor(PLACE_BY_ID.stadium, "unknown").tone).toBe("neutral");
+  it("shows no pill where there is no service", () => {
+    expect(pillFor(PLACE_BY_ID.hq, "unknown")).toBeNull();
+    expect(pillFor(PLACE_BY_ID.stadium, "unknown")).toBeNull();
   });
 });
 

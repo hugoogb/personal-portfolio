@@ -23,7 +23,7 @@ const srcSet = (small: string, large: string) => `${small} 640w, ${large} 1280w`
 export const PROJECTS: Project[] = [
   {
     name: "F1 Tracker",
-    desc: "Every Formula 1 season since 1950 as an interactive analytics dashboard - results, records, lap timing and title permutations. An AI race engineer answers questions straight from the data.",
+    desc: "Every Formula 1 season since 1950 as an interactive analytics dashboard: results, records, lap timing and title permutations. An AI race engineer answers questions straight from the data.",
     techStack: {
       languages: [TechId.Typescript, TechId.Python],
       frontend: [TechId.React, TechId.Nextjs, TechId.Tailwind],
@@ -43,7 +43,7 @@ export const PROJECTS: Project[] = [
   },
   {
     name: "ReadLedger",
-    desc: "A tracker for every book you own, from novels to manga - reading progress, yearly goals, what you've spent and what you've saved buying second-hand.",
+    desc: "A tracker for every book you own, from novels to manga: reading progress, yearly goals, what you've spent and what you've saved buying second-hand.",
     techStack: {
       languages: [TechId.Typescript],
       frontend: [TechId.React, TechId.Nextjs, TechId.Tailwind],
@@ -59,7 +59,7 @@ export const PROJECTS: Project[] = [
   },
   {
     name: "Wrapped Things",
-    desc: "An iPhone app that counts the things you actually do - gym visits, books, beers, flights. Log them, race friends head-to-head, and unwrap your week, month or year as a shareable Wrap.",
+    desc: "An iPhone app that counts the things you actually do: gym visits, books, beers, flights. Log them, race friends head-to-head, and unwrap your week, month or year as a shareable Wrap.",
     techStack: {
       languages: [TechId.Typescript],
       frontend: [TechId.React, TechId.Expo],
@@ -96,7 +96,7 @@ export const PROJECTS: Project[] = [
   },
   {
     name: "@avatar-generator",
-    desc: "A deterministic SVG avatar library: the same seed always gives the same avatar, across eleven styles. A core, one package per style, and renderers for React, Vue, Svelte, Angular and plain HTML.",
+    desc: "A deterministic SVG avatar library. The same seed always gives the same avatar, across eleven styles. A core, one package per style, and renderers for React, Vue, Svelte, Angular and plain HTML.",
     techStack: {
       languages: [TechId.Typescript],
       frontend: [TechId.Astro],

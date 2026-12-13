@@ -26,7 +26,6 @@ export interface Place {
   name: string;
   label?: string;
   kind: string;
-  pill: string;
   preLaunch?: boolean;
   desc: string;
   stats: string[];

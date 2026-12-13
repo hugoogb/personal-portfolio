@@ -5,7 +5,7 @@ import { readStops, stopInView } from "@/story/progress";
 import { prefersReducedMotion } from "@/utils/motion";
 
 const CANT_DRAW = "Your browser can't draw the 3D town";
-export const LITE_HINT = "3D is off (Lite) - choose Explore to turn it back on";
+export const LITE_HINT = "3D is off (Lite). Choose Explore to turn it back on.";
 
 const hasWebgl = () => !document.documentElement.classList.contains("no-webgl");
 
