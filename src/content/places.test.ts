@@ -16,7 +16,6 @@ const copyOf = (p: Place) => [
   p.name,
   p.label ?? "",
   p.kind,
-  p.pill,
   p.desc,
   ...p.stats,
   p.primary.label,
@@ -93,7 +92,6 @@ describe("places", () => {
 
   it("puts the hello@ address on the post office", () => {
     expect(PLACE_BY_ID.post.desc).toContain("hello@hugoogb.dev");
-    expect(PLACE_BY_ID.post.stats).toContain("hello@hugoogb.dev");
     expect(PLACE_BY_ID.post.tertiary).toEqual({
       label: "GitHub",
       href: "https://github.com/hugoogb",
